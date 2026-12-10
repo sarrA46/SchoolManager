@@ -1,4 +1,4 @@
-# 🎓 EduManage – School Management System
+
 
 A web application developed with **Laravel 12** for comprehensive school management, including students, academic records, grades, payments, attendance, timetables, and complaints.
 
